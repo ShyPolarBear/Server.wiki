@@ -9,7 +9,8 @@
 
 `.yml` 파일이 수정된 경우, [base64 인코딩](https://www.convertstring.com/ko/EncodeDecode/Base64Encode) 한 뒤에 github 환경 변수에 넣어주셔야 합니다.
 
-
+기존의 application.properties의 내용은 application.yml에 같이 넣어두겠습니다!
+github상 변수명은 `APPLICATION_YML`로 할께요
 
 ## CI/CD 흐름도
 1. 로컬에서 작업 → 깃허브 PR 생성 -> PR 트리거 활성화
