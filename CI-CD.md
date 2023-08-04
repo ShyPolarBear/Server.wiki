@@ -1,9 +1,9 @@
 ## :bulb: CI CD 내용 설명
 
-**CI** : PR 생성시 빌드 테스트. 
+**CI** : PR 생성 -> 빌드 테스트. 
 빌드 실패시 애플리케이션 자체가 작동 안 하므로 merge 불가능하게 설정해둘께요!
 
-**CD** : PR merge (develop브랜치)시 AWS EC2 에 자동 배포
+**CD** : PR merge (develop브랜치) -> AWS EC2 에 자동 배포
 
 ## ⚠️ 유의사항
 
